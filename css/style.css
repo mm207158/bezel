@@ -1,0 +1,244 @@
+/* === Global Styles === */
+h1, h2, h3, a, button ,h6{
+  font-family: "Poppins", sans-serif;
+}
+
+ul {
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+}
+
+/* === Navigation === */
+.my-nav {
+  background-color: rgba(0, 0, 0, 0.4);
+  border-bottom: solid 1px whitesmoke;
+}
+
+.my-nav .links {
+  border-right: solid 1px whitesmoke;
+}
+
+.my-nav .nav-item a {
+  font-size: 0.9375rem;
+  font-weight: 500;
+  margin: 0 10px;
+  color: white;
+}
+
+.my-nav .nav-item:hover a {
+  color: red;
+}
+
+/* === header Section === */
+.header{
+    background-image: url(../images/bg-image-28.jpg);
+    height: 100vh;
+     background-position: center;
+    background-size: cover;
+    position: relative;
+    
+}
+
+
+
+/* === About Section === */
+.about {
+  padding: 90px;
+  padding-top: 90px;
+}
+
+.about .info p {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 1.125rem;
+ 
+}
+
+.about .read-btn {
+  border: solid 1px gainsboro;
+  padding: 20px 40px;
+  margin-top: 4.25rem;
+  font-size: 0.6875rem;
+  font-weight: 500;
+  background-color: white;
+  color: black;
+  transition: all 0.3s ease;
+}
+
+.about .read-btn:hover {
+  background-color: black;
+  color: white;
+}
+
+/* === Team Section === */
+.team {
+  padding: 90px 0;
+  position: relative;
+  overflow: hidden;
+}
+
+.team h1 {
+  font-size: 2.375rem;
+  font-weight: 700;
+}
+
+.team .inner .team-info .overlay {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  width: 100%;
+  background-color: rgba(0, 195, 218, 0.9);
+  position: absolute;
+  top: 0;
+  left: 0;
+  border-radius: 8px;
+  transform: translateY(100%);
+  opacity: 0;
+  transition: all 0.5s;
+}
+
+.team .inner .team-info:hover .overlay {
+  transform: translateY(0%);
+  opacity: 1;
+}
+
+.team .overlay a {
+  padding: 5px;
+}
+
+/* === Pricing Section === */
+.pricing {
+  margin-top: 100px;
+  padding: 90px 0;
+}
+
+.pricing .h h1 {
+  font-size: 2.375rem;
+  font-weight: 700;
+}
+
+.pricing .price h2 {
+  font-size: 3.4375rem;
+  font-weight: 500;
+}
+
+.pricing span,
+.pricing h4 {
+  font-size: 15px;
+}
+
+.pricing .price {
+  position: relative;
+}
+
+.pricing .price span {
+  position: absolute;
+  bottom: 60px;
+  padding-right: 60px;
+}
+
+.inner-pricing {
+  margin-top: 90px;
+}
+
+.pricing .price p {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+}
+
+.gold {
+  box-shadow: 0 0 100px 17px gainsboro;
+}
+
+/* === Services Section === */
+.services {
+  margin-top: 100px;
+  padding: 100px 0;
+}
+
+.services .inner-headers h3 {
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.services .inner-info {
+  padding-top: 100px ;
+}
+
+.services .inner-info h2 {
+  font-size: 34px;
+  font-weight: 700;
+  color: white;
+}
+
+.services .inner-info p {
+  color: white;
+}
+
+.services .inner-info ul li{
+  padding: 10px 0;
+}
+
+.services .inner-info ul li span{
+ font-size: .9375rem;
+ font-weight: 400;
+
+  color: white;
+}
+
+/* === Contact Section === */
+.contact {
+  margin-top: 100px;
+  padding: 90px 0;
+}
+
+.contact-info h2 {
+  font-size: 34px;
+  font-weight: 700;
+}
+
+/* === Contact Section === */
+
+.works{
+    padding: 90px 0;
+    margin-top: 100px;
+}
+
+.works  h6{
+    font-size: .9125rem;
+      font-weight: 500;
+      
+
+}
+
+.works .inner-works .work-info img{
+    width: 100px;
+    margin-left: 80px;
+    
+
+}
+.works .inner-works .work-info{
+    
+   width: 60%; 
+}
+.works .inner-works .work-info .caption h4{
+   font-size: 1.5rem;
+      font-weight: 700;
+}
+.works .inner-works .work-info .caption p{
+
+    font-size: 1.2rem;
+      font-weight: 300; 
+       color: rgb(162, 162, 162);
+
+}
+.works .inner-works .work-info .caption p,span{
+    font-size: 1.125rem;
+    font-weight: 300;
+    color: rgb(162, 162, 162);
+
+}
